@@ -8,7 +8,7 @@
 <sup>2</sup> Centrum voor Wiskunde en Informatica (CWI)<br>
 <sup>3</sup> University of Trento
 
-[🌐 Project website](https://vibe-hust.github.io/timeweave_page/) · <a href="https://github.com/vibe-hust/timeweave_code"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/github-mark-white.svg"><img src="docs/assets/github-mark.svg" width="16" height="16" alt="GitHub"></picture> Code repository</a> · [📄 Paper + supplement](https://vibe-hust.github.io/timeweave_page/TimeWeave-paper.pdf)
+[🌐 Project website](https://vibe-hust.github.io/timeweave_page/) · <a href="https://github.com/vibe-hust/timeweave_code"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/github-mark-white.svg"><img src="docs/assets/github-mark.svg" width="16" height="16" alt="GitHub"></picture> Code repository</a> · [📄 Paper + supplement](https://vibe-hust.github.io/timeweave_page/TimeWeave-paper.pdf) · [🤗 Hugging Face](https://huggingface.co/vibelab/TimeWeave)
 
 **Global Time, Local Blocks: Generating Minute-Long Videos from Action Schedules**
 
