@@ -1,9 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite the TimeWeave preprint if you use this code."
+message: "Please cite the TimeWeave paper if you use this code."
 title: "Global Time, Local Blocks: Generating Minute-Long Videos from Action Schedules"
 type: software
 repository-code: "https://github.com/vibe-hust/timeweave_code"
 url: "https://vibe-hust.github.io/timeweave_page/"
+identifiers:
+  - type: url
+    value: "https://arxiv.org/abs/2612.10133"
+    description: "arXiv preprint (arXiv:2612.10133)"
 authors:
   - family-names: "Chen"
     given-names: "Yang"
@@ -29,3 +33,22 @@ authors:
     given-names: "Vincent Tao"
     affiliation: "Huazhong University of Science and Technology"
     website: "https://taohu.me/"
+preferred-citation:
+  type: article
+  title: "Global Time, Local Blocks: Generating Minute-Long Videos from Action Schedules"
+  authors:
+    - family-names: "Chen"
+      given-names: "Yang"
+    - family-names: "Qu"
+      given-names: "Chengsong"
+    - family-names: "Li"
+      given-names: "Runting"
+    - family-names: "Zhou"
+      given-names: "Xuemei"
+    - family-names: "Long"
+      given-names: "Teng"
+    - family-names: "Hu"
+      given-names: "Vincent Tao"
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.10133"
+  url: "https://arxiv.org/abs/2612.10133"
