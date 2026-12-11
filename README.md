@@ -8,7 +8,7 @@
 <sup>2</sup> Centrum voor Wiskunde en Informatica (CWI)<br>
 <sup>3</sup> University of Trento
 
-[🌐 Project website](https://vibe-hust.github.io/timeweave_page/) · <a href="https://github.com/vibe-hust/timeweave_code"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/github-mark-white.svg"><img src="docs/assets/github-mark.svg" width="16" height="16" alt="GitHub"></picture> Code repository</a> · [📄 Paper (arXiv)](https://arxiv.org/abs/2612.10133) · [🤗 Hugging Face](https://huggingface.co/vibelab/TimeWeave)
+[🌐 Project website](https://hulab.page/timeweave_page/) · <a href="https://github.com/vibe-hust/timeweave_code"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/github-mark-white.svg"><img src="docs/assets/github-mark.svg" width="16" height="16" alt="GitHub"></picture> Code repository</a> · [📄 Paper (arXiv)](https://arxiv.org/abs/2612.10133) · [🤗 Hugging Face](https://huggingface.co/vibelab/TimeWeave)
 
 **Global Time, Local Blocks: Generating Minute-Long Videos from Action Schedules**
 
@@ -21,7 +21,7 @@ TimeWeave (formerly OnTime) turns action schedules into long videos with a causa
 - **Rolling Timeline Conditioning (RTC):** each block sees nearby actions, with their original global intervals preserved.
 - **Global Context Anchoring (GCA):** scene and participant descriptions remain untimed and share attention with the scheduled actions.
 
-![Method overview](https://vibe-hust.github.io/timeweave_page/method.png)
+![Method overview](https://hulab.page/timeweave_page/method.png)
 
 <a id="release-scope"></a>
 

@@ -3,7 +3,7 @@ message: "Please cite the TimeWeave paper if you use this code."
 title: "Global Time, Local Blocks: Generating Minute-Long Videos from Action Schedules"
 type: software
 repository-code: "https://github.com/vibe-hust/timeweave_code"
-url: "https://vibe-hust.github.io/timeweave_page/"
+url: "https://hulab.page/timeweave_page/"
 identifiers:
   - type: url
     value: "https://arxiv.org/abs/2612.10133"
